@@ -1,6 +1,6 @@
-# 📅 Leave Management System
+# 📅 Absentra
 
-A web-based Leave Management System built using **React with TypeScript**, managed with **Redux Toolkit (RTK)** and **RTK Query**, and powered by a **`json-server`** backend. This system supports role-based access for Employees, Managers, and HR, with features like leave application, approval workflow, and employee management.
+Absentra - A web-based Leave Management System built using **React with TypeScript**, managed with **Redux Toolkit (RTK)** and **RTK Query**, and powered by a **`json-server`** backend. This system supports role-based access for Employees, Managers, and HR, with features like leave application, approval workflow, and employee management.
 
 ## 🧩 Features
 
