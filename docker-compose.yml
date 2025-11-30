@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.client
+    ports:
+      - "5173:5173"                # Vite dev server port
+    environment:
+      - VITE_API_URL=http://localhost:3000
+    depends_on:
+      - backend
+    volumes:
+      - ./client:/app              # mount frontend source for hot reload
+      - /app/node_modules         # keep container node_modules (anonymous volume)
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.server
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./server:/app             # mount server directory (includes employees.json)
+      - /app/node_modules         # keep container node_modules

@@ -1,0 +1,58 @@
+.page{
+  display: flex;
+}
+.list-container{
+  width:93%;
+  height: 100vh;
+  background-color: white;
+  color: black;
+  position: relative;
+
+  overflow-y: auto;
+}
+
+.emp-table {
+    /* width: 100%; */
+    width: inherit;
+    border-collapse: collapse;
+    font-size: 16px;
+    text-align: left;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .emp-table th {
+    background-color:darkblue;
+    color: white;
+    padding: 12px 15px;
+    font-weight: bold;
+  }
+  
+  .emp-table td {
+    padding: 12px 15px;
+    /* border-bottom: 1px solid #ddd; */
+    border-bottom: 1px solid darkblue;
+  }
+  
+  .emp-table tr:hover {
+    background-color: #f1f1f1;
+    transition: background-color 0.3s ease;
+  }
+  
+  .emp-table .clickable-span {
+    cursor: pointer;
+    color: #007bff;
+    margin: 0 5px;
+    transition: color 0.2s ease;
+  }
+  
+  .emp-table .clickable-span:hover {
+    color: #0056b3;
+  }
+  
+  .emp-table i {
+    margin-right: 4px;
+  }
+  

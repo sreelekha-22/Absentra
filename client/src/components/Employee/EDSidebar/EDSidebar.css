@@ -1,0 +1,47 @@
+.sideBar{
+    /* 5% */
+    height: 100vh;
+    width: 7%;
+    background-color: darkblue;
+    float: left;
+    /* color: white;    */
+}
+.icon-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-content:  center;
+    padding-top: 20px;
+    color: white;
+}
+
+
+.icon-md{
+    font-size: 20px;
+}
+.no-link-style {
+    color: inherit;
+    text-decoration: none;
+  }
+
+
+.navbar-link {
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    color: white;
+  }
+
+  .navbar-link:active{
+    background-color: white;
+    color: darkblue;
+  }
+
+  /* .clickable-div:hover {
+    background-color: #34495e;
+  } */
+  
+  .clickable-div.active {
+    background-color: white;
+    color: darkblue;
+  }

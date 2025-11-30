@@ -1,0 +1,109 @@
+.page{
+    display: flex;
+  }  
+
+.db-container{
+    
+    width:93%;
+    height: 100vh;
+    background-color: #f8edeb;
+    /* background-color: lightgray; */
+    color: black;
+    position: relative;
+
+    overflow-y: auto;
+}
+
+.title{
+    background-color: white;
+    color: darkblue;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+.mid-container{
+    width: 100%;
+    background-color: white;
+    /* height: 450px; */
+    min-height: 450px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.inner-container{
+    box-sizing: border-box;
+    border: 1px solid blue;
+    flex: 1 1 33%;
+    height: inherit;
+}
+/* 📱 For tablet / medium screens – 2 per row */
+@media (max-width: 900px) {
+    .inner-container {
+        flex: 1 1 50%;   /* 2 per row */
+    }
+}
+
+/* 📱 For mobile screens – 1 per row */
+@media (max-width: 600px) {
+    .inner-container {
+        flex: 1 1 100%;  /* stack vertically */
+    }
+}
+.flex-center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.bottom-container{
+    width: 100%;
+}
+.blue-btn{
+    background-color: darkblue;
+    color: white;
+    width: 200px;
+    height: 30px;
+}
+
+.btns-container{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* gap: 20px; */
+}
+
+.center-modal{
+    /* position: relative; */
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* semi-transparent overlay */
+    backdrop-filter: blur(5px); /* blurs the background */
+    z-index: 40; /* below modal but above content */
+  }
+.chart-container{
+    width: 100%;
+     height: 250px;
+}
+
+.leave-summary-cards{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10;
+}
+
+.leave-card{
+    text-align: center;
+}

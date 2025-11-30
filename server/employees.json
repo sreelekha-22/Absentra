@@ -1,0 +1,144 @@
+{
+  "lastEID": {
+    "value": "14"
+  },
+  "employees": [
+    {
+      "id": "8",
+      "name": "hr",
+      "email": "hr@test.com",
+      "password": "111",
+      "role": "HR",
+      "managerId": "",
+      "leaveBalance": 20,
+      "paidLeavesTaken": 0,
+      "unpaidLeavesTaken": 0
+    },
+    {
+      "id": "10",
+      "name": "m",
+      "email": "m@t.com",
+      "password": "111",
+      "role": "Manager",
+      "managerId": "10",
+      "leaveBalance": 16,
+      "paidLeavesTaken": 4,
+      "unpaidLeavesTaken": 0
+    },
+    {
+      "id": "12",
+      "name": "a",
+      "email": "a@t.com",
+      "password": "111",
+      "role": "Employee",
+      "managerId": "10",
+      "leaveBalance": 20,
+      "paidLeavesTaken": 0,
+      "unpaidLeavesTaken": 0
+    },
+    {
+      "id": "13",
+      "name": "b",
+      "email": "b@t.com",
+      "password": "111",
+      "role": "Manager",
+      "managerId": "10",
+      "leaveBalance": 20,
+      "paidLeavesTaken": 0,
+      "unpaidLeavesTaken": 0
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "Id4DFOWU2aR2NFl44ESRs",
+      "employeeId": "8",
+      "startDate": "2025-05-26T18:30:00.000Z",
+      "endDate": "2025-05-27T18:30:00.000Z",
+      "reason": "bhv",
+      "leaveType": "paid",
+      "createdAt": "2025-05-26T10:01:41.639Z",
+      "status": "APPROVED",
+      "approvedBy": "APPROVED by hr on  26 4 2025 "
+    },
+    {
+      "id": "1CAHoj1vVC3u4e4EF60Zi",
+      "employeeId": "10",
+      "startDate": "2025-05-12T18:30:00.000Z",
+      "endDate": "2025-05-15T18:30:00.000Z",
+      "reason": "nbhvgc",
+      "leaveType": "paid",
+      "createdAt": "2025-05-26T11:29:36.136Z",
+      "status": "APPROVED",
+      "approvedBy": "APPROVED by hr on  26 4 2025 "
+    },
+    {
+      "id": "AUXFsTczTB37BB3nmq7Vc",
+      "employeeId": "10",
+      "startDate": "2025-05-06T18:30:00.000Z",
+      "endDate": "2025-05-07T18:30:00.000Z",
+      "reason": "mnbv ",
+      "leaveType": "unpaid",
+      "createdAt": "2025-05-26T11:30:56.192Z",
+      "status": "REJECTED",
+      "approvedBy": "REJECTED by hr on  26 4 2025 "
+    },
+    {
+      "id": "S4-AGhhmrZb7Jmk0ww0a0",
+      "employeeId": "12",
+      "startDate": "2025-04-30T18:30:00.000Z",
+      "endDate": "2025-05-01T18:30:00.000Z",
+      "reason": "mnjbhvgcf",
+      "leaveType": "paid",
+      "createdAt": "2025-05-28T05:55:11.925Z",
+      "status": "CANCELLED",
+      "approvedBy": "CANCELLED by a on  28 5 2025 "
+    },
+    {
+      "id": "tt6UK8mT_G11HQUWzyGyC",
+      "employeeId": "8",
+      "startDate": "2025-05-07T18:30:00.000Z",
+      "endDate": "2025-05-08T18:30:00.000Z",
+      "reason": "welcome AR smart glasses not just as a tool, but as a bridge to a more informed, efficient, and empathetic future.welcome AR smart glasses not just as a tool, but as a bridge to a more informed, effic",
+      "leaveType": "bereavement",
+      "createdAt": "2025-05-28T08:38:37.817Z",
+      "status": "APPROVED",
+      "approvedBy": "APPROVED by hr on 28 4 2025"
+    },
+    {
+      "id": "nYfUCfUz5zGxofdS2Z3sY",
+      "employeeId": "8",
+      "startDate": "2025-04-30T18:30:00.000Z",
+      "endDate": "2025-05-01T18:30:00.000Z",
+      "leaveType": "paid",
+      "reason": "sd",
+      "notifyTeam": "",
+      "status": "REJECTED",
+      "approvedBy": "REJECTED by hr on 29 4 2025",
+      "createdAt": "2025-05-29T03:58:24.105Z"
+    },
+    {
+      "id": "uf1J6qrM6LFg_7XaMQ5ZN",
+      "employeeId": "12",
+      "startDate": "2025-09-08T18:30:00.000Z",
+      "endDate": "2025-09-10T18:30:00.000Z",
+      "leaveType": "paid",
+      "reason": "jb",
+      "notifyTeam": "",
+      "status": "PENDING",
+      "approvedBy": "No action taken yet",
+      "createdAt": "2025-09-02T08:43:38.231Z"
+    },
+    {
+      "id": "KNarjwTT-4hdmfEy3Vsdo",
+      "employeeId": "10",
+      "startDate": "2025-11-03T18:30:00.000Z",
+      "endDate": "2025-11-04T18:30:00.000Z",
+      "leaveType": "unpaid",
+      "reason": "Occ1",
+      "notifyTeam": "",
+      "status": "PENDING",
+      "approvedBy": "No action taken yet",
+      "createdAt": "2025-11-30T11:59:25.246Z"
+    }
+  ]
+}

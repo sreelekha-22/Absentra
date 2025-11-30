@@ -1,0 +1,49 @@
+.login-form{
+    display: flex;
+    flex-direction: column;
+     width: 400px; 
+    height: 320px; 
+    justify-content: center;
+    align-items: center;
+
+
+    border: 1px solid black;
+}
+.center{
+    /* can vary acc. to header,, */
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-container{
+    /* border: 1px solid red; */
+    padding: 5px;
+    width: 310px;
+}
+
+.input-label{
+    font-size: 20px;
+    font-weight: 600;
+    
+}
+.input-box{
+    height: 30px;
+    width: 300px;
+    display: block;
+}
+.button{
+    height: 40px;
+    width: 310px;
+    background-color: darkblue;
+    color: white;
+
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.error-msg{
+    color: red;
+}

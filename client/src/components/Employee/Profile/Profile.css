@@ -1,0 +1,22 @@
+.profile-container{
+    border: 1px solid orangered;
+    border-radius: 10px;
+    width: 90%;
+    height: 220px;
+    /* width: 400px; */
+    display: flex;
+    flex-direction: column;
+    /* gap:5px; */
+    justify-content: space-evenly;
+    padding-left: 30px;
+
+}
+.profile-container div {
+    min-width: 100%;
+    max-width: 100%;
+    overflow: auto;
+}
+.green-bg{
+    background-color: lightgreen;
+
+}

@@ -1,0 +1,21 @@
+# Development Dockerfile for Vite (hot-reload)
+FROM node:18
+
+# Set working dir
+WORKDIR /app
+
+# Copy package files and install first (cache friendly)
+COPY client/package*.json ./ 
+
+# Install dependencies inside image (node_modules kept in container)
+RUN npm install
+
+# Copy the rest of the frontend app
+COPY client ./
+
+# Expose the Vite dev port
+EXPOSE 5173
+
+# Start Vite in host mode so it is reachable from host machine
+# NOTE: using JSON array syntax so /bin/sh errors don't occur
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]

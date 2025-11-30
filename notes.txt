@@ -1,0 +1,5 @@
+# stop + remove any old containers
+docker-compose down --volumes --remove-orphans
+
+# build & start
+docker-compose up --build

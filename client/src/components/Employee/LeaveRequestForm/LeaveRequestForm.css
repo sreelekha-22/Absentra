@@ -1,0 +1,90 @@
+.medium{
+  width: 280px;
+  height: 40px;
+}
+
+.full-width-date,
+.full-width-date .react-datepicker__input-container {
+  width: 100%;
+}
+
+
+/* 
+
+.modal-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+   
+    width: 700px;
+    height: 300px;
+    padding: 20px;
+    border-radius: 8px;
+   
+    border: 1px solid #ccc;
+
+    z-index: 1000;
+    background-color: white ;
+
+
+  
+  }
+  .leave-form-items{
+    display: grid;
+    grid-template-rows: 60px 100px 100px 50px;
+    grid-template-columns: 1fr 1fr;
+    gap:2px;
+  }
+
+  .textArea{
+    resize: none;
+  }
+  .block{
+    display: block;
+  }
+
+  .r1{
+    grid-row: 1;
+  }
+  .r2{
+    grid-row: 2;
+  }
+  .r3{
+    grid-row: 3;
+  }
+  .r4{
+    grid-row: 4;
+  }
+  .c1{
+    grid-column: 1;
+  }
+  .c2{
+    grid-column: 2;
+  }
+  .right{
+    justify-self: end;
+  }
+  .btn-sm{
+    background-color: darkblue;
+    color: white;
+    width: 80px;
+    height: 30px;
+    margin-right: 20px;
+
+    transition: all 0.2s ease-in-out;
+  }
+  .medium{
+    width: 280px;
+    height: 40px;
+  }
+
+  .btn-sm:disabled {
+    background-color: #cccccc; 
+    color: #666666;
+    cursor: not-allowed;
+    opacity: 0.7;
+    border: 1px solid #bbb;
+  }
+  
+  */

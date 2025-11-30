@@ -1,0 +1,13 @@
+FROM node:18
+WORKDIR /app
+
+# copy server folder and package.json if any (server folder should contain employees.json)
+COPY server /app
+
+# install json-server globally (small and simple)
+RUN npm install -g json-server
+
+EXPOSE 3000
+
+# json-server v1+ watches file by default; keep the standard command
+CMD ["json-server", "--watch", "employees.json", "--port", "3000", "--host", "0.0.0.0"]

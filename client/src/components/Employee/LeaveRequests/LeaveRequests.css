@@ -1,0 +1,45 @@
+.req-section{
+    background-color: white;
+    width: 100%;
+}
+.reuests-container{
+    background-color: white;
+    color: black;
+    min-width:  100%;
+    overflow-x: auto;
+    /* min-width: max-content;  */
+    
+}
+.req{
+    margin-top: 10px;
+    min-width: max-content; 
+    /* width: 100%; */
+    /* min-width:  100%; */
+    /* overflow-x: auto; */
+    height: 80px;
+    display: flex;
+    flex-wrap: nowrap;
+    /* display: grid;
+    
+    margin-bottom: 10px;
+    grid-template-columns: 150px 250px 150px 150px 150px 250px 200px; */
+    /* grid-template-columns: 100px 200px 100px 100px 100px 200px 100px; */
+}
+.req-field{
+    border:1px solid black;
+    padding: 5px;
+    width: 200px;
+    /* min-height: 100%;
+    overflow-y: auto; */
+}
+.req-field-content{
+    max-height: 60%;
+    overflow-y: auto;
+}
+/* .medium{
+    width: 250px;
+} */
+.action-select{
+    width: 150px;
+    height: 40px;
+}
