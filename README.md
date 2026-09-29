@@ -27,9 +27,9 @@ Absentra - A web-based Leave Management System built using **React with TypeScri
 ### 📝 Leave Management
 
 - Apply leave with date range, type, and reason
-- Leave status tracking: Pending, Approved, Rejected
-- Leave balance of 20 days per employee
-- Balance updates persist across sessions
+- Leave status tracking: Pending, Approved, Rejected, Cancelled
+- Leave balance seeded at 20 days (the seed data also includes an employee at 16 after 4 paid days taken)
+- Balance updates persist across sessions (current user kept in `localStorage`)
 
 ### 👥 Employee Management (HR Only)
 
@@ -38,11 +38,15 @@ Absentra - A web-based Leave Management System built using **React with TypeScri
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: [Vite](https://vitejs.dev/) + React + TypeScript
-- **State Management**: Redux Toolkit + RTK Query
-- **Backend**: [json-server](https://github.com/typicode/json-server) (mock REST API)
-- **Database**: Local JSON file (`src/database/employees.json`)
-- **Styling**: CSS
+- **Frontend**: [Vite](https://vitejs.dev/) 6 + React 19 + TypeScript 5.8
+- **State Management**: Redux Toolkit 2 + RTK Query (imported from `@reduxjs/toolkit/query/react`)
+- **Routing**: react-router-dom 7
+- **Backend**: [json-server](https://github.com/typicode/json-server) (mock REST API on port 3000)
+- **Database**: Local JSON file (`server/employees.json`)
+- **Styling**: plain CSS
+
+> Note: RTK Query ships **inside** `@reduxjs/toolkit` (v1.9+). There is no separate
+> `@reduxjs/query` package to install.
 
 ## 📦 How to Run the Project
 
@@ -59,7 +63,7 @@ npm install -g json-server
 
 Start the mock API server:
 
-npx json-server --watch src/database/employees.json --port 3000
+npx json-server --watch server/employees.json --port 3000
 
 This will start a REST API at http://localhost:3000
 
@@ -80,8 +84,14 @@ Port may vary slightly depending on what's already running
 
 ### Default Login Credentials (for demo/testing)
 
-| Role     | Email    | Password |
-| -------- | -------- | -------- |
-| Employee | a@t.com  | 111      |
-| Manager  | m@t.com  | 111      |
-| HR       | hr@t.com | 111      |
+Seeded in `server/employees.json`:
+
+| Role     | Email       | Password | Notes |
+| -------- | ----------- | -------- | ----- |
+| Employee | a@t.com     | 111      | balance 20 |
+| Employee | b@t.com     | 111      | balance 20, role `Manager` |
+| Manager  | m@t.com     | 111      | balance 16, 4 paid days taken |
+| HR       | hr@test.com | 111      | balance 20 |
+
+> `hr@test.com` is spelled differently from the other accounts — that is how it is seeded, not a typo
+> in this README.
